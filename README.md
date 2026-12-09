@@ -65,6 +65,15 @@ I specialize in **React, Next.js, TypeScript, and modern frontend architecture**
     />
   </a>
 
+  <a href="https://sumitw.netlify.app">
+    <img
+      src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/icons/sde1.svg"
+      width="48"
+      height="38"
+      alt="Email"
+    />
+  </a>
+
 </div>
 
 ---
