@@ -116,6 +116,7 @@ I specialize in **React, Next.js, TypeScript, and modern frontend architecture**
   <img
     src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
     height="200"
+    width="50%"
     alt="Developer animation 2"
   />
 </div>
@@ -124,6 +125,7 @@ I specialize in **React, Next.js, TypeScript, and modern frontend architecture**
   <img
     src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/images/heroimage4.png"
     height="200"
+    width="50%"
     alt="Developer image 1"
   />
 </div>
