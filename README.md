@@ -55,97 +55,63 @@ I believe good frontend engineering isn't just about making interfaces work. It'
 
 ## Tech Stack
 
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=323330" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
+<p align="center">
+  <b>CORE DEVELOPMENT</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind&theme=dark" /><br /><br />
 </p>
 
-### Frameworks & UI
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=next.js&amp;logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=white" alt="React Router" />
-  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&amp;logo=mui&amp;logoColor=white" alt="Material UI" />
-  <img src="https://img.shields.io/badge/Styled_Components-DB7093?style=for-the-badge&amp;logo=styledcomponents&amp;logoColor=white" alt="Styled Components" />
+<p align="center">
+  <b>STATE MANAGEMENT & UI</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=redux,materialui,styledcomponents&theme=dark" />
+  <br />
+  <sub>Zustand · React Query · React Router · Axios · React Hook Form</sub><br /><br />
 </p>
 
-### State Management & Data
-
-<p>
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&amp;logo=redux&amp;logoColor=white" alt="Redux" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="Zustand" />
-  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&amp;logo=reactquery&amp;logoColor=white" alt="React Query" />
-  <img src="https://img.shields.io/badge/Axios-671DDF?style=for-the-badge&amp;logo=axios&amp;logoColor=white" alt="Axios" />
-  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&amp;logo=reacthookform&amp;logoColor=white" alt="React Hook Form" />
+<p align="center">
+  <b>ARCHITECTURE & BUILD TOOLS</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=webpack,vite,git,github,gitlab&theme=dark" />
+  <br />
+  <sub>Module Federation · Storybook · npm · Yarn</sub><br /><br />
 </p>
 
-### Architecture & Build Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Module_Federation-333333?style=for-the-badge" alt="Module Federation" />
-  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&amp;logo=webpack&amp;logoColor=black" alt="Webpack" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&amp;logo=storybook&amp;logoColor=white" alt="Storybook" />
+<p align="center">
+  <b>TESTING & QUALITY</b>><br /><br />
+  <img src="https://skillicons.dev/icons?i=jest&theme=dark" />
+  <br />
+  <sub>React Testing Library · Mock Service Worker (MSW)</sub><br /><br />
 </p>
-
-### Testing & Developer Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&amp;logo=jest&amp;logoColor=white" alt="Jest" />
-  <img src="https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&amp;logo=testinglibrary&amp;logoColor=white" alt="React Testing Library" />
-  <img src="https://img.shields.io/badge/MSW-FF6A33?style=for-the-badge" alt="Mock Service Worker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&amp;logo=npm&amp;logoColor=white" alt="npm" />
-  <img src="https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&amp;logo=yarn&amp;logoColor=white" alt="Yarn" />
-</p>
-
----
 
 ## GitHub Activity
-## GitHub Activity
 
-<table>
-  <tr>
-    <td width="50%" align="left" valign="middle">
-      <img
-        src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
-        width="356"
-        alt="Personal animated artwork"
-      />
-    </td>
-    <td width="50%" align="right" valign="middle">
-      <img
-        src="https://streak-stats.demolab.com/?user=samkw&theme=dark&hide_border=true"
-        alt="GitHub contribution streak"
-      />
-    </td>
-  </tr>
+<p align="center">
+  <img
+    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
+    width="300"
+    alt="Personal animated artwork"
+  />
+  &nbsp;&nbsp;
+  <img
+    src="https://streak-stats.demolab.com/?user=samkw&amp;theme=dark&amp;hide_border=true"
+    width="420"
+    alt="GitHub contribution streak"
+  />
+</p>
 
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <img
-        src="https://github-readme-stats.shion.dev/api/top-langs/?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact"
-        width="100%"
-        alt="Most used programming languages"
-      />
-    </td>
-    <td width="50%" align="right" valign="top">
-      <img
-        src="https://github-readme-stats.shion.dev/api?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true"
-        width="100%"
-        alt="GitHub statistics"
-      />
-    </td>
-  </tr>
-</table>
+<br />
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=samkw&amp;theme=dark&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact"
+    width="360"
+    alt="Most used programming languages"
+  />
+  &nbsp;&nbsp;
+  <img
+    src="https://github-readme-stats.shion.dev/api?username=samkw&amp;theme=dark&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true"
+    width="360"
+    alt="GitHub statistics"
+  />
+</p>
 
 <p align="center">
   <a href="https://github.com/samkw">
