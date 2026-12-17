@@ -110,14 +110,42 @@ I believe good frontend engineering isn't just about making interfaces work. It'
 ---
 
 ## GitHub Activity
-  <img
-    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
-    width="356"
-    alt="Personal animated artwork"
-  />
-![](https://streak-stats.demolab.com/?user=samkw&theme=dark&hide_border=true)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-![](https://github-readme-stats.shion.dev/api?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+## GitHub Activity
+
+<table>
+  <tr>
+    <td width="50%" align="left" valign="middle">
+      <img
+        src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
+        width="356"
+        alt="Personal animated artwork"
+      />
+    </td>
+    <td width="50%" align="right" valign="middle">
+      <img
+        src="https://streak-stats.demolab.com/?user=samkw&theme=dark&hide_border=true"
+        alt="GitHub contribution streak"
+      />
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img
+        src="https://github-readme-stats.shion.dev/api/top-langs/?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact"
+        width="100%"
+        alt="Most used programming languages"
+      />
+    </td>
+    <td width="50%" align="right" valign="top">
+      <img
+        src="https://github-readme-stats.shion.dev/api?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true"
+        width="100%"
+        alt="GitHub statistics"
+      />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/samkw">
