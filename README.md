@@ -1,129 +1,143 @@
-<div align="center">
-
+ <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&reversal=true&text=Hi%20I'm%20Sumit&fontSize=30&fontAlign=15&fontAlignY=25&stroke=-&animation=fadeIn&desc=Frontend%20Developer&descSize=15&descAlign=13&descAlignY=38&textBg=false&color=gradient"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;height=240&amp;section=header&amp;text=SUMIT%20WAGHMARE&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlign=50&amp;fontAlignY=35&amp;desc=FRONTEND%20ENGINEER%20%7C%20REACT%20%7C%20NEXT.JS%20%7C%20TYPESCRIPT&amp;descSize=15&amp;descAlign=50&amp;descAlignY=55&amp;animation=fadeIn&amp;color=0:0f172a,100:1e3a8a"
     width="100%"
-    alt="Hi I'm Sumit - Frontend Developer"
+    alt="Sumit Waghmare — Frontend Engineer"
   />
+</p>
 
-</div>
+<h2 align="center">Building Interfaces. Engineering Experiences.</h2>
 
-## 🔷 About Me
+<p align="center">
+  Frontend Engineer passionate about creating scalable, performant, and intuitive web applications.
+</p>
 
-Frontend Engineer passionate about building **fast, scalable, and delightful web experiences**.
-
-I specialize in **React, Next.js, TypeScript, and modern frontend architecture**, with a strong focus on performance, accessibility, and clean, maintainable code. I enjoy turning complex product requirements into intuitive user interfaces that scale.
-
-### 🔷 What I Do
-
- 🔴 Build production-grade applications with **React & Next.js**<br>
- 🟣 Design reusable component libraries and scalable frontend architectures<br>
- 🔵 Optimize rendering performance, bundle size, and **Core Web Vitals**<br>
- 🟢 Write reliable unit tests with **Jest & React Testing Library**<br>
- 🟡 Migrate large JavaScript codebases to **TypeScript**<br>
- 🟠 Collaborate closely with product, design, and backend teams to ship high-quality features
-
----
-
-## 🔷 Connect With Me
-
-<div align="left">
-
-  <a href="https://www.linkedin.com/in/sumit-waghmare/" target="_blank">
-    <img
-      src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg"
-      width="48"
-      height="38"
-      alt="LinkedIn"
-    />
+<p align="center">
+  <a href="https://www.linkedin.com/in/sumit-waghmare">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
-
-  <a href="https://wa.me/9503420068" target="_blank">
-    <img
-      src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg"
-      width="48"
-      height="38"
-      alt="WhatsApp"
-    />
+  <a href="https://github.com/samkw">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   </a>
-
-  <a href="https://instagram.com/sumit.kw" target="_blank">
-    <img
-      src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg"
-      width="48"
-      height="38"
-      alt="Instagram"
-    />
-  </a>
-
-  <a href="mailto:sumitkwaghmare556@gmail.com">
-    <img
-      src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg"
-      width="48"
-      height="38"
-      alt="Email"
-    />
-  </a>
-
   <a href="https://sumitw.netlify.app">
-    <img
-      src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/icons/sde1.svg"
-      width="48"
-      height="38"
-      alt="Email"
-    />
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=About.me&amp;logoColor=white" alt="Portfolio" />
   </a>
-
-</div>
-
----
-
-## 🔷 Tech Stack
-
-### Frontend
-
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154.svg?style=for-the-badge&logo=react-query&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245.svg?style=for-the-badge&logo=react-router&logoColor=white)
-
-### Styling & UI
-
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093.svg?style=for-the-badge&logo=styled-components&logoColor=white)
-![Semantic UI React](https://img.shields.io/badge/Semantic_UI_React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white)
-
-### Tools & Testing
-
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
-![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Yarn](https://img.shields.io/badge/Yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
+  <a href="mailto:sumitkwaghmare556@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/919503420068">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp" />
+  </a>
+</p>
 
 ---
 
-## 🔷 GitHub Activity
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif" width="356" />
-  <img src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/images/heroimage4.png" width="142" />
-</div>
+## About Me
+
+I'm a Frontend Engineer focused on building **scalable, high-performance, and maintainable web applications**.
+
+My primary stack revolves around **React, Next.js, and TypeScript**. I've worked on enterprise applications involving customer data platforms, campaign management, and journey-based workflows.
+
+I enjoy solving the engineering challenges behind great user experiences — from designing reusable component systems and managing complex application state to optimizing rendering performance and improving developer experience.
+
+I believe good frontend engineering isn't just about making interfaces work. It's about making them **predictable, accessible, performant, and easy to evolve.**
+
+## What I Do
+
+- Build production-grade applications using **React, Next.js, and TypeScript**.
+- Design reusable component systems and scalable frontend architectures.
+- Develop modular applications using **Micro Frontends and Module Federation**.
+- Manage complex application state and asynchronous data flows.
+- Optimize rendering performance, bundle sizes, and Core Web Vitals.
+- Write reliable tests using **Jest, React Testing Library, and MSW**.
+- Modernize JavaScript codebases through TypeScript migrations.
+- Collaborate with product, design, and backend teams to deliver production-ready features.
+
+## Tech Stack
+
+### Languages
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=323330" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
+</p>
+
+### Frameworks & UI
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=next.js&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&amp;logo=mui&amp;logoColor=white" alt="Material UI" />
+  <img src="https://img.shields.io/badge/Styled_Components-DB7093?style=for-the-badge&amp;logo=styledcomponents&amp;logoColor=white" alt="Styled Components" />
+</p>
+
+### State Management & Data
+
+<p>
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&amp;logo=redux&amp;logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="Zustand" />
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&amp;logo=reactquery&amp;logoColor=white" alt="React Query" />
+  <img src="https://img.shields.io/badge/Axios-671DDF?style=for-the-badge&amp;logo=axios&amp;logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&amp;logo=reacthookform&amp;logoColor=white" alt="React Hook Form" />
+</p>
+
+### Architecture & Build Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Module_Federation-333333?style=for-the-badge" alt="Module Federation" />
+  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&amp;logo=webpack&amp;logoColor=black" alt="Webpack" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&amp;logo=storybook&amp;logoColor=white" alt="Storybook" />
+</p>
+
+### Testing & Developer Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&amp;logo=jest&amp;logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&amp;logo=testinglibrary&amp;logoColor=white" alt="React Testing Library" />
+  <img src="https://img.shields.io/badge/MSW-FF6A33?style=for-the-badge" alt="Mock Service Worker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&amp;logo=npm&amp;logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&amp;logo=yarn&amp;logoColor=white" alt="Yarn" />
+</p>
 
 ---
 
-## 🔷 Random Dev Quote
+## GitHub Activity
 
-<div align="left">
+<p align="center">
   <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"
-    alt="Random developer quote"
+    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
+    width="356"
+    alt="Personal animated artwork"
   />
-</div>
+  <img
+    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/images/heroimage4.png"
+    width="142"
+    alt="Personal profile artwork"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/samkw">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my GitHub repositories" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Thanks for stopping by.</b>
+  <br />
+  <sub>Always learning. Always building. Always improving.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0:1e3a8a,100:0f172a" width="100%" alt="Decorative footer" />
+</p>
