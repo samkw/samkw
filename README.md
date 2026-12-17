@@ -119,15 +119,6 @@ I believe good frontend engineering isn't just about making interfaces work. It'
 ![](https://github-readme-stats.shion.dev/api?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-## Beyond the code
-<p align="center">
-  <img
-    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
-    width="356"
-    alt="Personal animated artwork"
-  />
-</p>
-
 <p align="center">
   <a href="https://github.com/samkw">
     <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my GitHub repositories" />
