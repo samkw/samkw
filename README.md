@@ -112,23 +112,10 @@ I specialize in **React, Next.js, TypeScript, and modern frontend architecture**
 ---
 
 ## 🔷 GitHub Activity
-<p align="left">
-  <img
-    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
-    height="200"
-    width="356"
-    alt="Developer animation 2"
-  />
-</p>
-
-<p align="right">
-  <img
-    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/images/heroimage4.png"
-    height="200"
-    width="142"
-    alt="Developer image 1"
-  />
-</p>
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif" width="356" />
+  <img src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/images/heroimage4.png" width="142" />
+</div>
 
 ---
 
