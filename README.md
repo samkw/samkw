@@ -22,7 +22,7 @@
 
 </div>
 
-About Me
+</h3>About Me</h3>
 
 I'm a Frontend Engineer focused on building fast, scalable, and maintainable web applications.
 
@@ -30,7 +30,7 @@ My experience revolves around developing enterprise-grade applications using Rea
 
 I enjoy solving frontend problems beyond the UI — understanding rendering behaviour, designing scalable architectures, improving application performance, and making development workflows more efficient.
 
-A few things I care about:
+</h3>A few things I care about:</h3>
 
 Engineering scalable frontend architectures and modular applications.
 Building reusable component systems and maintainable codebases.
@@ -41,7 +41,7 @@ Exploring AI-assisted development and building AI-powered applications.
 
 
 
-# Frontend Engineering
+ <h3>Frontend Engineering</h3>
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -50,7 +50,7 @@ Exploring AI-assisted development and building AI-powered applications.
 ![React Query](https://img.shields.io/badge/React_Query-FF4154.svg?style=for-the-badge&logo=react-query&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245.svg?style=for-the-badge&logo=react-router&logoColor=white)
 
-UI & Styling
+ <h3>UI & Styling</h3>
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -58,7 +58,7 @@ UI & Styling
 ![Semantic UI React](https://img.shields.io/badge/Semantic_UI_React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white)
 
 
-Tools & Testing
+ <h3>Tools & Testing</h3>
 ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Webpack](https://img.shields.io/badge/Webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
 ![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white)
@@ -68,7 +68,7 @@ Tools & Testing
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![Yarn](https://img.shields.io/badge/Yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
 
-A Little Beyond the Code
+</h3>A Little Beyond the Code</h3>
 
 <div align="center">
   <img
@@ -85,7 +85,7 @@ A Little Beyond the Code
   />
 </div>
 
-Connect
+</h3>Connect</h3>
 
 <div align="center">
 
