@@ -114,7 +114,7 @@ I believe good frontend engineering isn't just about making interfaces work. It'
 </p>
 
 <p align="center">
-  <a href="https://github.com/samkw">
+  <a href="https://github.com/samkw?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my GitHub repositories" />
   </a>
 </p>
