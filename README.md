@@ -111,6 +111,12 @@ I believe good frontend engineering isn't just about making interfaces work. It'
 
 ## GitHub Activity
 ![](https://streak-stats.demolab.com/?user=samkw&theme=dark&hide_border=true)
+  <img
+    src="https://cdn.jsdelivr.net/gh/samkw/Portfolio-assets/gifs/skw2.gif"
+    width="356"
+    alt="Personal animated artwork"
+  />
+![](https://github-readme-stats.shion.dev/api?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=samkw&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 ## Beyond the code
