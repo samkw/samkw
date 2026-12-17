@@ -33,82 +33,40 @@ I enjoy solving frontend problems beyond the UI — understanding rendering beha
 A few things I care about:
 
 Engineering scalable frontend architectures and modular applications.
-
 Building reusable component systems and maintainable codebases.
-
 Understanding React internals, rendering behaviour, and performance optimization.
-
 Improving Core Web Vitals, bundle size, and application responsiveness.
-
 Writing strongly typed, testable, and predictable code.
-
 Exploring AI-assisted development and building AI-powered applications.
 
-Engineering Focus
-
-Area
-
-Focus
-
-Frontend Engineering
-
-React, Next.js, TypeScript
-
-Architecture
-
-Micro Frontends, Module Federation, Design Patterns
-
-State Management
-
-Redux, Zustand, React Query
-
-Performance
-
-Rendering Optimization, Code Splitting, Core Web Vitals
-
-Testing
-
-Jest, React Testing Library, MSW
-
-Developer Experience
-
-Type Safety, Reusable Components, Tooling
-
-AI Engineering
-
-LLM Fundamentals, AI-Assisted Development
-
-Tech Stack
-
-Frontend Engineering
 
 
-
-
-
-
-
-
+# Frontend Engineering
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154.svg?style=for-the-badge&logo=react-query&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245.svg?style=for-the-badge&logo=react-router&logoColor=white)
 
 UI & Styling
-
-
-
-
-
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093.svg?style=for-the-badge&logo=styled-components&logoColor=white)
+![Semantic UI React](https://img.shields.io/badge/Semantic_UI_React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white)
 
 
 Tools & Testing
-
-
-
-
-
-
-
-
-
-
+![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+![Yarn](https://img.shields.io/badge/Yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
 
 A Little Beyond the Code
 
